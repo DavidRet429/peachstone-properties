@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peachstone Properties</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- We're setting up a custom color for the "peach" accent color based on your branding -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        peach: {
+                            500: '#F5B095',
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-800 font-sans antialiased">
+
+    <!-- Header - Top Navigation -->
+    <header class="bg-white border-b border-gray-200">
+        <nav class="container mx-auto p-4 flex justify-between items-center">
+            <h1 class="text-3xl font-serif font-bold text-gray-900">
+                Peachstone Properties
+            </h1>
+            <button class="bg-gray-900 text-white px-6 py-3 rounded-full font-semibold hover:bg-gray-700 transition duration-300 transform hover:-translate-y-1 shadow-lg">
+                Log In
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="bg-gray-50">
+        <div class="container mx-auto px-4 py-24 text-center">
+            <h2 class="text-6xl md:text-7xl font-serif font-extrabold text-gray-900 leading-tight mb-6">
+                Discover Your Next <br class="hidden md:block"> Investment Opportunity
+            </h2>
+            <p class="text-lg md:text-xl text-gray-600 mb-10 max-w-3xl mx-auto">
+                We specialize in exclusive off-market and creative finance real estate deals. Our platform connects you with high-quality properties and simplifies your investment journey.
+            </p>
+            <button class="bg-peach-500 text-gray-900 text-lg px-10 py-5 rounded-full font-bold hover:bg-peach-500/80 transition duration-300 transform hover:scale-105 shadow-xl">
+                Explore Deals
+            </button>
+        </div>
+    </main>
+
+    <!-- Features Section -->
+    <section class="py-24">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <!-- Feature 1 -->
+                <div class="bg-gray-100 p-8 rounded-2xl shadow-md text-center">
+                    <div class="mb-4 text-peach-500">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10v11l1-2 1 2 1-2 1 2V10a2 2 0 012-2h12a2 2 0 012 2v11l-1-2-1 2-1-2-1 2V10a2 2 0 01-2-2H5a2 2 0 01-2-2zM15 15h1m-1 4h1m-4-4h1m-1 4h1M4 5h16a2 2 0 012 2v2a2 2 0 01-2 2H4a2 2 0 01-2-2V7a2 2 0 012-2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 font-serif">Exclusive Opportunities</h3>
+                    <p class="text-gray-600">Gain access to a curated selection of off-market and creative finance properties you won't find anywhere else.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-gray-100 p-8 rounded-2xl shadow-md text-center">
+                    <div class="mb-4 text-peach-500">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 font-serif">Intelligent Analysis</h3>
+                    <p class="text-gray-600">Our AI-powered chatbot provides instant answers and deep insights into each deal's potential, market, and terms.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-gray-100 p-8 rounded-2xl shadow-md text-center">
+                    <div class="mb-4 text-peach-500">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 font-serif">Seamless Experience</h3>
+                    <p class="text-gray-600">From scheduling a tour to making an offer, our platform simplifies the entire disposition process for you and your team.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-gray-900 text-white py-24">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-4xl md:text-5xl font-serif font-bold leading-tight mb-4">
+                Ready to Find Your Next Deal?
+            </h3>
+            <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                Join our exclusive network of investors today to get notified about new deals as soon as they become available.
+            </p>
+            <button class="bg-peach-500 text-gray-900 text-lg px-10 py-5 rounded-full font-bold hover:bg-peach-500/80 transition duration-300 transform hover:scale-105 shadow-xl">
+                Join Now
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 text-gray-400 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 Peachstone Properties. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
