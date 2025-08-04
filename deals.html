@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Deals - Peachstone Properties</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tailwind CSS configuration with our custom brand colors and fonts -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        peach: {
+                            500: '#F5B095',
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+    <!-- Header - Top Navigation -->
+    <header class="bg-white border-b border-gray-200">
+        <nav class="container mx-auto p-4 flex justify-between items-center">
+            <div>
+                <a href="index.html">
+                    <h1 class="text-3xl font-serif font-bold text-gray-900">
+                        Peachstone Properties
+                    </h1>
+                    <p class="text-sm text-gray-500 mt-1">by Peachstone Partners</p>
+                </a>
+            </div>
+            <button class="bg-gray-900 text-white px-6 py-3 rounded-full font-semibold hover:bg-gray-700 transition duration-300 transform hover:-translate-y-1 shadow-lg">
+                Log In
+            </button>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-4 py-12">
+        <!-- Main Heading for the Deals Page -->
+        <h2 class="text-4xl md:text-5xl font-serif font-bold text-center mb-12">
+            Available Investment Opportunities
+        </h2>
+
+        <!-- Grid of Placeholder Property Cards -->
+        <section id="deal-cards" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
+            <!-- Property Card 1 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl">
+                <img src="https://placehold.co/600x400/F5B095/171717?text=Deal+1" alt="Placeholder property image" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold font-serif mb-2">123 Main Street, Anytown, GA</h3>
+                    <p class="text-gray-900 font-bold text-2xl mb-2">$250,000</p>
+                    <div class="text-gray-600 flex items-center space-x-4">
+                        <span>3 beds</span>
+                        <span>2 baths</span>
+                        <span>1,800 sq ft</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Property Card 2 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl">
+                <img src="https://placehold.co/600x400/171717/F5B095?text=Deal+2" alt="Placeholder property image" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold font-serif mb-2">456 Oak Avenue, Metropolis, GA</h3>
+                    <p class="text-gray-900 font-bold text-2xl mb-2">$310,000</p>
+                    <div class="text-gray-600 flex items-center space-x-4">
+                        <span>4 beds</span>
+                        <span>3 baths</span>
+                        <span>2,200 sq ft</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Property Card 3 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl">
+                <img src="https://placehold.co/600x400/F5B095/171717?text=Deal+3" alt="Placeholder property image" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold font-serif mb-2">789 Pine Street, Smallville, GA</h3>
+                    <p class="text-gray-900 font-bold text-2xl mb-2">$185,000</p>
+                    <div class="text-gray-600 flex items-center space-x-4">
+                        <span>2 beds</span>
+                        <span>1 baths</span>
+                        <span>1,200 sq ft</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Property Card 4 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl">
+                <img src="https://placehold.co/600x400/171717/F5B095?text=Deal+4" alt="Placeholder property image" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold font-serif mb-2">1010 Elm Street, Othertown, GA</h3>
+                    <p class="text-gray-900 font-bold text-2xl mb-2">$425,000</p>
+                    <div class="text-gray-600 flex items-center space-x-4">
+                        <span>5 beds</span>
+                        <span>4 baths</span>
+                        <span>3,500 sq ft</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Property Card 5 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl">
+                <img src="https://placehold.co/600x400/F5B095/171717?text=Deal+5" alt="Placeholder property image" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold font-serif mb-2">1111 Willow Lane, Suburbia, GA</h3>
+                    <p class="text-gray-900 font-bold text-2xl mb-2">$290,000</p>
+                    <div class="text-gray-600 flex items-center space-x-4">
+                        <span>3 beds</span>
+                        <span>2 baths</span>
+                        <span>1,950 sq ft</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Property Card 6 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl">
+                <img src="https://placehold.co/600x400/171717/F5B095?text=Deal+6" alt="Placeholder property image" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold font-serif mb-2">2222 Birch Road, Lakeside, GA</h3>
+                    <p class="text-gray-900 font-bold text-2xl mb-2">$515,000</p>
+                    <div class="text-gray-600 flex items-center space-x-4">
+                        <span>4 beds</span>
+                        <span>3 baths</span>
+                        <span>2,700 sq ft</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Preview of a Single Detailed Property Page -->
+        <section id="detailed-property-preview" class="bg-white rounded-xl shadow-lg p-8 md:p-12">
+            <h2 class="text-4xl font-serif font-bold mb-8 text-center">
+                Detailed Property Page Preview
+            </h2>
+            <div class="flex flex-col lg:flex-row lg:space-x-8">
+                <!-- Image Gallery -->
+                <div class="w-full lg:w-2/3 mb-8 lg:mb-0">
+                    <img src="https://placehold.co/1200x800/F5B095/171717?text=Main+Property+Photo" alt="Main property photo" class="w-full rounded-lg mb-4 shadow-md">
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <img src="https://placehold.co/300x200/F5B095/171717?text=Photo+1" alt="Thumbnail 1" class="w-full h-24 object-cover rounded-lg">
+                        <img src="https://placehold.co/300x200/171717/F5B095?text=Photo+2" alt="Thumbnail 2" class="w-full h-24 object-cover rounded-lg">
+                        <img src="https://placehold.co/300x200/F5B095/171717?text=Photo+3" alt="Thumbnail 3" class="w-full h-24 object-cover rounded-lg">
+                        <img src="https://placehold.co/300x200/171717/F5B095?text=Photo+4" alt="Thumbnail 4" class="w-full h-24 object-cover rounded-lg">
+                    </div>
+                </div>
+                
+                <!-- Property Details and CTA -->
+                <div class="w-full lg:w-1/3">
+                    <h1 class="text-3xl font-serif font-bold text-gray-900 mb-2">
+                        123 Main Street
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-4">Anytown, GA 30303</p>
+                    
+                    <p class="text-4xl font-bold text-gray-900 mb-6">$250,000</p>
+                    
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div>
+                            <span class="block font-semibold text-gray-900">Bedrooms</span>
+                            <span class="block text-gray-600">3</span>
+                        </div>
+                        <div>
+                            <span class="block font-semibold text-gray-900">Bathrooms</span>
+                            <span class="block text-gray-600">2</span>
+                        </div>
+                        <div>
+                            <span class="block font-semibold text-gray-900">Square Footage</span>
+                            <span class="block text-gray-600">1,800</span>
+                        </div>
+                        <div>
+                            <span class="block font-semibold text-gray-900">Year Built</span>
+                            <span class="block text-gray-600">1985</span>
+                        </div>
+                    </div>
+
+                    <hr class="border-gray-200 my-6">
+
+                    <!-- Description and Highlights -->
+                    <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Description</h3>
+                    <p class="text-gray-600 mb-6">This charming off-market property offers a fantastic investment opportunity in a rapidly appreciating neighborhood. With creative financing terms available, this is perfect for a buy-and-hold investor or a quick flip. Seller is highly motivated. Property is in fair condition with an estimated repair budget.</p>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col space-y-4">
+                        <button class="bg-peach-500 text-gray-900 text-lg px-8 py-4 rounded-full font-bold hover:bg-peach-400 transition duration-300 transform hover:scale-105 shadow-xl">
+                            Schedule Tour
+                        </button>
+                        <button class="bg-gray-900 text-white text-lg px-8 py-4 rounded-full font-bold hover:bg-gray-700 transition duration-300 transform hover:-translate-y-1 shadow-lg">
+                            Make an Offer
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8 mt-20">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 Peachstone Properties. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
